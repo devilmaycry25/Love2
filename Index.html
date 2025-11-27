@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For My Drishya 🌸❤️</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        font-family: "Poppins", sans-serif;
+        background: linear-gradient(to bottom right, #ffe0eb, #ffffff);
+        overflow-x: hidden;
+        text-align: center;
+    }
+
+    h1 {
+        margin-top: 60px;
+        font-size: 3rem;
+        color: #d63384;
+        font-weight: 700;
+    }
+
+    .subtitle {
+        font-size: 1.3rem;
+        color: #8a004e;
+        margin-top: -10px;
+        margin-bottom: 25px;
+    }
+
+    p {
+        font-size: 1.2rem;
+        color: #7a2454;
+        padding: 0 25px;
+        line-height: 1.6;
+    }
+
+    /* Flower decorations */
+    .flower {
+        position: fixed;
+        bottom: -20px;
+        animation: rise 10s linear infinite;
+        opacity: 0.8;
+    }
+
+    @keyframes rise {
+        0% { transform: translateY(0) rotate(0deg); opacity: 1; }
+        100% { transform: translateY(-120vh) rotate(360deg); opacity: 0; }
+    }
+
+    /* Button */
+    .btn {
+        display: inline-block;
+        margin-top: 25px;
+        padding: 12px 25px;
+        background: #ffb3d9;
+        color: white;
+        border-radius: 25px;
+        font-size: 1.2rem;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    .btn:hover {
+        background: #ff94cb;
+    }
+
+    /* Surprise message */
+    #surprise {
+        display: none;
+        margin-top: 25px;
+        font-size: 1.6rem;
+        color: #d63384;
+        font-weight: 600;
+        padding: 0 20px;
+    }
+
+    /* Love timeline */
+    .timeline-title {
+        margin-top: 60px;
+        font-size: 2rem;
+        color: #b3005c;
+        font-weight: 600;
+    }
+
+    .timeline {
+        margin: 30px auto;
+        width: 90%;
+        max-width: 500px;
+        text-align: left;
+        background: #ffe6f3;
+        padding: 20px;
+        border-radius: 15px;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .timeline p {
+        margin: 10px 0;
+        color: #6a1b41;
+    }
+</style>
+</head>
+
+<body>
+
+<h1>For My Drishya 🌸</h1>
+<div class="subtitle">My flower since 14 April 2020</div>
+
+<p>
+    Every moment with you has been soft, beautiful, and filled with warmth —  
+    just like a blooming flower.  
+    You make my world brighter in ways I never imagined.  
+</p>
+
+<div class="btn" onclick="showSurprise()">Tap for a Surprise 💌</div>
+
+<div id="surprise">
+    I love you endlessly, Drishya.  
+    You are my always. ❤️
+</div>
+
+<h2 class="timeline-title">🌸 Our Journey Since 14/04/2020</h2>
+
+<div class="timeline">
+    <p>💗 <b>14 April 2020</b> – The day our story began.</p>
+    <p>🌷 The smiles, the messages, the little moments…</p>
+    <p>🌸 Every day we grow together, just like flowers in spring.</p>
+    <p>💞 And I’m grateful for every second of us.</p>
+</div>
+
+<script>
+function showSurprise() {
+    document.getElementById("surprise").style.display = "block";
+}
+
+// floating flower petals
+const flowers = ["🌸", "🌺", "🌷", "💮"];
+
+setInterval(() => {
+    const f = document.createElement("div");
+    f.classList.add("flower");
+    f.innerHTML = flowers[Math.floor(Math.random()*flowers.length)];
+    f.style.left = Math.random() * 100 + "vw";
+    f.style.fontSize = (20 + Math.random()*25) + "px";
+    f.style.animationDuration = (6 + Math.random()*5) + "s";
+    document.body.appendChild(f);
+
+    setTimeout(() => f.remove(), 12000);
+}, 600);
+</script>
+
+</body>
+</html>
